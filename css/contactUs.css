@@ -1,0 +1,453 @@
+/* Main contact section */
+#contactMain {
+  display: flex;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  min-height: calc(100vh - 80px);
+  min-height: -webkit-calc(100vh - 80px);
+  background: white;
+}
+
+.contact-form-section {
+  flex: 1;
+  -webkit-flex: 1;
+  -ms-flex: 1;
+  padding: 80px 60px;
+  display: flex;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  flex-direction: column;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  justify-content: center;
+  -webkit-justify-content: center;
+  -ms-flex-pack: center;
+  max-width: 100%;
+}
+
+.contact-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.contact-subtitle {
+  font-size: 24px;
+  color: #666;
+  margin-bottom: 60px;
+  font-weight: 400;
+}
+
+.contact-form {
+  text-align: right;
+  max-width: 500px;
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 20px 24px;
+  border: 2px solid #ddd;
+  border-radius: 50px;
+  font-size: 16px;
+  background: white;
+  transition: border-color 0.3s ease;
+  -webkit-transition: border-color 0.3s ease;
+  -moz-transition: border-color 0.3s ease;
+  -ms-transition: border-color 0.3s ease;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #333;
+}
+
+.form-input::placeholder {
+  color: #999;
+}
+
+.form-input::-webkit-input-placeholder {
+  color: #999;
+}
+
+.form-input::-moz-placeholder {
+  color: #999;
+}
+
+.form-input:-ms-input-placeholder {
+  color: #999;
+}
+
+.message-input {
+  border-radius: 24px;
+  min-height: 120px;
+  resize: vertical;
+  padding-top: 20px;
+}
+
+.submit-btn {
+  background: #000;
+  color: white;
+  border: none;
+  padding: 16px 40px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  -webkit-transition: background-color 0.3s ease;
+  -moz-transition: background-color 0.3s ease;
+  -ms-transition: background-color 0.3s ease;
+  margin-top: 20px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  min-height: 48px;
+  min-width: 120px;
+}
+
+.submit-btn:hover {
+  background: #333;
+}
+
+.contact-image-section {
+  flex: 1;
+  -webkit-flex: 1;
+  -ms-flex: 1;
+  background-image: url("../images/contact1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 494px;
+  max-width: 50%;
+  height: 637px;
+  min-height: 400px;
+}
+
+/* Privacy notice */
+.privacy-notice {
+  background: #e8e8e8;
+  padding: 20px 80px;
+  margin-left: 102px;
+  border-radius: 12px;
+  font-size: 16px;
+  line-height: 1.2;
+  color: #555;
+  width: 802px;
+  max-width: calc(100% - 40px);
+  font-weight: 400;
+  font-family: "inter";
+  text-align: left;
+}
+
+/* 大屏幕优化 */
+@media (min-width: 1200px) {
+  .contact-form-section {
+    padding: 100px 80px;
+  }
+
+  .contact-title {
+    font-size: 52px;
+  }
+
+  .contact-subtitle {
+    font-size: 26px;
+  }
+}
+
+/* 中等屏幕适配 */
+@media (max-width: 1024px) {
+  .contact-form-section {
+    padding: 60px 40px;
+  }
+
+  .contact-title {
+    font-size: 42px;
+  }
+
+  .contact-subtitle {
+    font-size: 22px;
+    margin-bottom: 50px;
+  }
+
+  .contact-image-section {
+    width: auto;
+    max-width: 45%;
+  }
+
+  .privacy-notice {
+    margin-left: 60px;
+    padding: 20px 60px;
+    width: auto;
+    max-width: calc(100% - 120px);
+  }
+}
+
+/* 平板设备适配 */
+@media (max-width: 768px) {
+  #contactMain {
+    flex-direction: column;
+    -webkit-flex-direction: column;
+    -ms-flex-direction: column;
+  }
+
+  .contact-form-section {
+    padding: 40px 30px;
+    order: 1;
+  }
+
+  .contact-title {
+    font-size: 36px;
+  }
+
+  .contact-subtitle {
+    font-size: 20px;
+    margin-bottom: 40px;
+  }
+
+  .contact-form {
+    max-width: 100%;
+  }
+
+  .contact-image-section {
+    min-height: 300px;
+    max-width: 100%;
+    width: 100%;
+    height: 300px;
+    order: 2;
+  }
+
+  .privacy-notice {
+    margin: 20px;
+    margin-left: 20px;
+    padding: 30px;
+    width: auto;
+    max-width: calc(100% - 40px);
+  }
+}
+
+/* 手机横屏适配 */
+@media (max-width: 640px) {
+  .contact-form-section {
+    padding: 30px 20px;
+  }
+
+  .contact-title {
+    font-size: 32px;
+    margin-bottom: 12px;
+  }
+
+  .contact-subtitle {
+    font-size: 18px;
+    margin-bottom: 35px;
+  }
+
+  .form-input {
+    padding: 18px 20px;
+    font-size: 16px;
+  }
+
+  .message-input {
+    min-height: 100px;
+  }
+
+  .submit-btn {
+    padding: 14px 32px;
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .contact-image-section {
+    height: 250px;
+    min-height: 250px;
+  }
+
+  .privacy-notice {
+    margin: 15px;
+    margin-left: 15px;
+    padding: 20px;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+}
+
+/* 手机竖屏适配 */
+@media (max-width: 480px) {
+  .contact-form-section {
+    padding: 25px 15px;
+  }
+
+  .contact-title {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .contact-subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+
+  .contact-form {
+    text-align: center;
+  }
+
+  .form-input {
+    padding: 16px 18px;
+    border-radius: 25px;
+  }
+
+  .message-input {
+    border-radius: 20px;
+    min-height: 90px;
+  }
+
+  .submit-btn {
+    padding: 12px 28px;
+    font-size: 15px;
+    width: 100%;
+    max-width: 180px;
+  }
+
+  .contact-image-section {
+    height: 200px;
+    min-height: 200px;
+  }
+
+  .privacy-notice {
+    margin: 10px;
+    margin-left: 10px;
+    padding: 15px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+}
+
+/* 超小屏幕适配 */
+@media (max-width: 360px) {
+  .contact-title {
+    font-size: 24px;
+  }
+
+  .contact-subtitle {
+    font-size: 15px;
+  }
+
+  .form-input {
+    padding: 14px 16px;
+    font-size: 15px;
+  }
+
+  .submit-btn {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+
+  .contact-image-section {
+    height: 180px;
+    min-height: 180px;
+  }
+}
+
+/* 浏览器兼容性修复 */
+
+/* Safari */
+@supports (-webkit-appearance: none) {
+  .form-input,
+  .submit-btn {
+    -webkit-appearance: none;
+  }
+}
+
+/* Firefox */
+@-moz-document url-prefix() {
+  .form-input {
+    -moz-appearance: none;
+  }
+}
+
+/* IE11 兼容 */
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+  #contactMain {
+    display: -ms-flexbox;
+    -ms-flex-direction: row;
+  }
+
+  .contact-form-section {
+    -ms-flex: 1;
+  }
+
+  .contact-image-section {
+    -ms-flex: 1;
+  }
+
+  @media (max-width: 768px) {
+    #contactMain {
+      -ms-flex-direction: column;
+    }
+  }
+}
+
+/* 高分辨率屏幕优化 */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .contact-image-section {
+    background-image: url("../images/contact1@2x.png");
+  }
+}
+
+/* 触摸设备优化 */
+@media (pointer: coarse) {
+  .form-input {
+    min-height: 48px;
+  }
+
+  .submit-btn {
+    min-height: 48px;
+    min-width: 48px;
+  }
+}
+
+/* 横屏模式优化 */
+@media (orientation: landscape) and (max-height: 500px) {
+  .contact-form-section {
+    padding: 20px 30px;
+  }
+
+  .contact-title {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  .contact-subtitle {
+    font-size: 18px;
+    margin-bottom: 25px;
+  }
+
+  .contact-image-section {
+    min-height: 200px;
+  }
+}
+
+/* 打印样式 */
+@media print {
+  .contact-image-section {
+    display: none;
+  }
+
+  .contact-form-section {
+    padding: 20px;
+  }
+
+  .submit-btn {
+    display: none;
+  }
+}

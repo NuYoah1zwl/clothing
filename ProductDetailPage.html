@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProductDetailPage</title>
+    <link rel="stylesheet" href="css/font.css" />
+    <link rel="stylesheet" href="css/current.css" />
+    <link rel="stylesheet" href="css/ProductDetailPage.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container" id="font_nav">
+        <div class="logo">
+          <img src="images/logo.png" alt="H&M" class="logo-img" />
+        </div>
+        <div class="search-icon leftThis">
+          <a href="index.html">
+            <img src="images/Expand_left_light.png" />
+          </a>
+        </div>
+        <nav class="main-nav" style="margin-left: 6%">
+          <ul class="nav-list">
+            <li><a href="#" class="nav-link article">WOMEN</a></li>
+            <li><a href="#" class="nav-link">MEN</a></li>
+            <li><a href="#" class="nav-link">KIDS</a></li>
+          </ul>
+        </nav>
+        <div class="header-icons">
+          <button class="icon-btn">
+            <img src="images/Search_light.svg" alt="描述文本" />
+          </button>
+          <button class="icon-btn">
+            <img src="images/User_alt_light.svg" alt="描述文本" />
+          </button>
+          <button class="icon-btn">
+            <img src="images/Bag_alt_light.svg" alt="描述文本" />
+          </button>
+        </div>
+      </div>
+    </header>
+    <!--main  -->
+    <main id="mainArea">
+      <div class="product-detail">
+        <div class="product-images">
+          <img
+            src="images/ProductDetailPageImg1.png"
+            alt="Tie-strap maxi dress main view"
+            class="main-image"
+            id="mainImage"
+          />
+
+          <div class="thumbnail-grid">
+            <img
+              src="images/ProductDetailPageImg2.png"
+              alt="Dress detail view"
+              class="thumbnail"
+              onclick="changeMainImage(this.src)"
+            />
+            <img
+              src="images/ProductDetailPageImg3.png"
+              alt="Dress back view"
+              class="thumbnail"
+              onclick="changeMainImage(this.src)"
+            />
+          </div>
+          <img
+            src="images/ProductDetailPageImg4.png"
+            alt="Dress back view"
+            class="thumbnail active"
+            onclick="changeMainImage(this.src)"
+          />
+        </div>
+
+        <div class="product-info">
+          <h1 class="product-title">Tie-strap maxi dress</h1>
+          <p class="product-price">RM129.90</p>
+
+          <div class="size-selector">
+            <!-- <label class="size-label"></label> -->
+            <select class="size-dropdown">
+              <option>Select your size</option>
+              <option>XS</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+            </select>
+            <div class="size-guide">Size guide</div>
+          </div>
+
+          <button class="add-button">ADD</button>
+
+          <div class="product-details">
+            <div class="detail-section">
+              <div class="detail-header">
+                <span>Description & fit</span>
+                <span class="plus-icon">+</span>
+              </div>
+            </div>
+
+            <div class="detail-section">
+              <div class="detail-header">
+                <span>Materials</span>
+                <span class="plus-icon">+</span>
+              </div>
+            </div>
+
+            <div class="detail-section">
+              <div class="detail-header">
+                <span>Care guide</span>
+                <span class="plus-icon">+</span>
+              </div>
+            </div>
+
+            <div class="detail-section">
+              <div class="detail-header">
+                <span>Delivery and Payment</span>
+                <span class="plus-icon">+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3 class="footer-title">Corporate info</h3>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">Career at H&M</a></li>
+              <li>
+                <a href="about.html" class="footer-link">About H&M Group</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Sustainability H&M Group</a>
+              </li>
+              <li><a href="#" class="footer-link">Press</a></li>
+              <li><a href="#" class="footer-link">Investor relations</a></li>
+              <li><a href="#" class="footer-link">Corporate governance</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3 class="footer-title">Help</h3>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">Customer Service</a></li>
+              <li><a href="#" class="footer-link">My Account</a></li>
+              <li>
+                <a href="contactUs.html" class="footer-link">Find a store</a>
+              </li>
+              <li><a href="#" class="footer-link">Legal & Privacy</a></li>
+              <li><a href="#" class="footer-link">Contact</a></li>
+              <li><a href="#" class="footer-link">Report a scam</a></li>
+              <li><a href="#" class="footer-link">Secure shopping</a></li>
+              <li><a href="#" class="footer-link">Cookie Notice</a></li>
+              <li><a href="#" class="footer-link">Cookie Settings</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3 class="footer-title">Not a member yet?</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="#" class="footer-link"
+                  >Get 10% off — become a member today</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="footer-bottom-content">
+            <div class="footer-logo">
+              <img src="images/logo2.png" alt="H&M" class="logo-img" />
+              <p class="region-text">Change Region: RM</p>
+            </div>
+            <div class="social-icons">
+              <a href="#" class="social-link">
+                <img src="images/Group.png" alt="" />
+              </a>
+              <a href="#" class="social-link">
+                <img src="images/Group (1).png" alt="" />
+              </a>
+              <a href="#" class="social-link">
+                <img src="images/Group (2).png" alt="" />
+              </a>
+              <a href="#" class="social-link">
+                <img src="images/Group (3).png" alt="" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/ProductDetailPage.js"></script>
+  </body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>home</title>
+    <link rel="stylesheet" href="css/font.css" />
+    <link rel="stylesheet" href="css/current.css" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-container" id="font_nav">
+        <div class="logo">
+          <img src="images/logo.png" alt="H&M" class="logo-img" />
+        </div>
+        <nav class="main-nav">
+          <ul class="nav-list">
+            <li id="popup">
+              <a href="#" class="nav-link article">WOMEN</a>
+              <div id="aside">
+                <!-- Top Navigation -->
+                <nav class="top-nav">
+                  <div class="nav-item active">WOMEN</div>
+                  <div class="nav-item">MEN</div>
+                  <div class="nav-item">KIDS</div>
+                </nav>
+
+                <!-- Main Content Area -->
+                <div class="main-content">
+                  <!-- Left Sidebar - Clothing -->
+                  <aside class="left-sidebar">
+                    <h3 class="category-title">CLOTHING</h3>
+                    <ul class="category-list">
+                      <li>DRESSES</li>
+                      <li>NEW ARRIVALS</li>
+                      <li>SHIRTS BLOUSES</li>
+                      <li>TOPS</li>
+                      <li>T-SHIRT</li>
+                      <li>TROUSERS</li>
+                      <li>SHORTS</li>
+                      <li>JEANS</li>
+                      <li>SKIRTS</li>
+                      <li>ALL WOMENSWEAR</li>
+                    </ul>
+                  </aside>
+
+                  <!-- Right Sidebar - Accessories -->
+                  <aside class="right-sidebar">
+                    <h3 class="category-title">ACCESSORIES</h3>
+                    <ul class="category-list">
+                      <li>NEW ACCESSORIES</li>
+                      <li>BAGS</li>
+                      <li>HATS</li>
+                      <li>SOCKS</li>
+                      <li>BELTS</li>
+                      <li>SHOES</li>
+                    </ul>
+                  </aside>
+
+                  <!-- Main Image Section -->
+                </div>
+                <div class="image-placeholder">
+                  <img src="images/tcc.png" alt="" />
+                  <div class="sale-overlay">SALE</div>
+                </div>
+              </div>
+            </li>
+            <li><a href="#" class="nav-link">MEN</a></li>
+            <li><a href="#" class="nav-link">KIDS</a></li>
+          </ul>
+        </nav>
+        <div class="header-icons">
+          <button class="icon-btn">
+            <img src="images/Search_light.svg" alt="描述文本" />
+          </button>
+          <button class="icon-btn">
+            <img src="images/User_alt_light.svg" alt="描述文本" />
+          </button>
+          <button class="icon-btn">
+            <img src="images/Bag_alt_light.svg" alt="描述文本" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section with Carousel -->
+    <section class="hero">
+      <div class="hero-container">
+        <button class="nav-arrow nav-arrow-left" onclick="previousSlide()">
+          <span class="arrow-icon">‹</span>
+        </button>
+
+        <div class="carousel-container">
+          <div class="hero-text">
+            <h1 class="hero-title">NEW ARRIVALS</h1>
+          </div>
+
+          <div class="carousel-wrapper">
+            <!-- Slide 1 -->
+            <div class="carousel-slide active">
+              <div class="slide-images">
+                <div class="slide-image">
+                  <a href=""></a>
+                  <img
+                    src="images/lbt1-1.png"
+                    alt="New Arrivals - Style 1"
+                    class="hero-img"
+                  />
+                </div>
+                <div class="slide-image">
+                  <img
+                    src="images/lbt1-2.png"
+                    alt="New Arrivals - Style 2"
+                    class="hero-img"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-slide">
+              <div class="slide-images">
+                <div class="slide-image">
+                  <img
+                    src="images/lbt2-1.png"
+                    alt="New Arrivals - Style 3"
+                    class="hero-img"
+                  />
+                </div>
+                <div class="slide-image">
+                  <a href="#">
+                    <img
+                      src="images/lbt2-2.png"
+                      alt="New Arrivals - Style 4"
+                      class="hero-img"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-slide">
+              <div class="slide-images">
+                <div class="slide-image">
+                  <img
+                    src="images/lbt3-1.png"
+                    alt="New Arrivals - Style 5"
+                    class="hero-img"
+                  />
+                </div>
+                <div class="slide-image" id="target">
+                  <a href="ProductDetailPage.html" style="height: 730px">
+                    <img
+                      src="images/lbt3-2.png"
+                      alt="New Arrivals - Style 6"
+                      class="hero-img"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="nav-arrow nav-arrow-right" onclick="nextSlide()">
+          <span class="arrow-icon">›</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Explore Styles Section -->
+    <section class="explore-styles">
+      <div class="container">
+        <h2 class="section-title">Explore Styles</h2>
+        <div class="styles-grid" id="font_nav">
+          <div class="style-item">
+            <img src="images/home1.png" alt="Tops" class="style-img" />
+            <div class="style-info">
+              <h3 class="style-category">TOPS</h3>
+              <p class="style-subcategory">EXPLORE</p>
+            </div>
+          </div>
+          <div class="style-item">
+            <img src="images/home2.png" alt="Pants" class="style-img" />
+            <div class="style-info">
+              <h3 class="style-category">PANTS</h3>
+              <p class="style-subcategory">EXPLORE</p>
+            </div>
+          </div>
+          <div class="style-item">
+            <img src="images/home3.png" alt="Dresses" class="style-img" />
+            <div class="style-info">
+              <h3 class="style-category">DRESSES</h3>
+              <p class="style-subcategory">EXPLORE</p>
+            </div>
+          </div>
+          <div class="style-item">
+            <img src="images/home4.png" alt="Shoes" class="style-img" />
+            <div class="style-info">
+              <h3 class="style-category">SHOES</h3>
+              <p class="style-subcategory">EXPLORE</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- New In Section -->
+    <section class="new-in">
+      <div class="container">
+        <h2 class="section-title">NEW IN</h2>
+        <div class="new-in-hero">
+          <img
+            src="images/home5.png"
+            alt="New In Collection"
+            class="new-in-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3 class="footer-title">Corporate info</h3>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">Career at H&M</a></li>
+              <li>
+                <a href="about.html" class="footer-link">About H&M Group</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Sustainability H&M Group</a>
+              </li>
+              <li><a href="#" class="footer-link">Press</a></li>
+              <li><a href="#" class="footer-link">Investor relations</a></li>
+              <li><a href="#" class="footer-link">Corporate governance</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3 class="footer-title">Help</h3>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">Customer Service</a></li>
+              <li><a href="#" class="footer-link">My Account</a></li>
+              <li>
+                <a href="contactUs.html" class="footer-link">Find a store</a>
+              </li>
+              <li><a href="#" class="footer-link">Legal & Privacy</a></li>
+              <li><a href="#" class="footer-link">Contact</a></li>
+              <li><a href="#" class="footer-link">Report a scam</a></li>
+              <li><a href="#" class="footer-link">Secure shopping</a></li>
+              <li><a href="#" class="footer-link">Cookie Notice</a></li>
+              <li><a href="#" class="footer-link">Cookie Settings</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3 class="footer-title">Not a member yet?</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="#" class="footer-link"
+                  >Get 10% off — become a member today</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="footer-bottom-content">
+            <div class="footer-logo">
+              <img src="images/logo2.png" alt="H&M" class="logo-img" />
+              <p class="region-text">Change Region: RM</p>
+            </div>
+            <div class="social-icons">
+              <a href="#" class="social-link">
+                <img src="images/Group.png" alt="" />
+              </a>
+              <a href="#" class="social-link">
+                <img src="images/Group (1).png" alt="" />
+              </a>
+              <a href="#" class="social-link">
+                <img src="images/Group (2).png" alt="" />
+              </a>
+              <a href="#" class="social-link">
+                <img src="images/Group (3).png" alt="" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>

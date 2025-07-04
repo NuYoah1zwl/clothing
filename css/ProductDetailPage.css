@@ -1,0 +1,871 @@
+/* 添加基础兼容性设置 */
+
+.leftThis {
+  margin-left: 60px;
+}
+
+#mainArea {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  width: 100%;
+}
+
+.product-detail {
+  display: grid;
+  display: -ms-grid;
+  grid-template-columns: 1fr 400px;
+  -ms-grid-columns: 1fr 40px 400px;
+  gap: 40px;
+  margin-bottom: 60px;
+  align-items: start;
+  -ms-grid-row-align: start;
+}
+
+.product-images {
+  display: flex;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  flex-direction: column;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  width: 100%;
+  max-width: 600px;
+}
+
+.main-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.thumbnail-grid {
+  display: grid;
+  display: -ms-grid;
+  grid-template-columns: repeat(2, 1fr);
+  -ms-grid-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.thumbnail {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+  -webkit-transition: opacity 0.3s ease;
+  -moz-transition: opacity 0.3s ease;
+  -ms-transition: opacity 0.3s ease;
+  display: block;
+}
+
+.thumbnail:hover {
+  opacity: 0.8;
+}
+
+.product-info {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px 0;
+}
+
+.product-title {
+  font-size: 28px;
+  font-weight: 300;
+  margin-bottom: 10px;
+  color: #333;
+  line-height: 1.3;
+}
+
+.product-price {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.size-selector {
+  margin-bottom: 25px;
+}
+
+.size-label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.size-dropdown {
+  width: 100%;
+  padding: 15px 0px;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+  margin: 20px 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  transition: border-color 0.3s ease;
+  -webkit-transition: border-color 0.3s ease;
+  -moz-transition: border-color 0.3s ease;
+  -ms-transition: border-color 0.3s ease;
+}
+
+.size-dropdown:focus {
+  border-bottom: 1px solid #000;
+  outline: none;
+}
+
+.size-guide {
+  font-size: 12px;
+  color: #666;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  -webkit-transition: color 0.3s ease;
+  -moz-transition: color 0.3s ease;
+  -ms-transition: color 0.3s ease;
+  padding: 5px 0;
+}
+
+.size-guide:hover {
+  color: #333;
+}
+
+.add-button {
+  width: 100%;
+  padding: 15px;
+  background: #000;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: background 0.3s ease;
+  -webkit-transition: background 0.3s ease;
+  -moz-transition: background 0.3s ease;
+  -ms-transition: background 0.3s ease;
+  min-height: 48px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.add-button:hover {
+  background: #333;
+}
+
+.add-button:focus {
+  outline: 2px solid #666;
+  outline-offset: 2px;
+}
+
+.product-details {
+  border-top: 1px solid #eee;
+}
+
+.detail-section {
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.detail-header {
+  display: flex;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  justify-content: space-between;
+  -webkit-justify-content: space-between;
+  -ms-flex-pack: justify;
+  align-items: center;
+  -webkit-align-items: center;
+  -ms-flex-align: center;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  transition: color 0.3s ease;
+  -webkit-transition: color 0.3s ease;
+  -moz-transition: color 0.3s ease;
+  -ms-transition: color 0.3s ease;
+  padding: 10px 0;
+  min-height: 44px;
+}
+
+.detail-header:hover {
+  color: #666;
+}
+
+.plus-icon {
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.additional-images {
+  margin-top: 60px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 300;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.image-gallery {
+  display: grid;
+  display: -ms-grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.gallery-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.footer {
+  padding: 60px 0 0;
+}
+
+.footer-content {
+  display: grid;
+  display: -ms-grid;
+  grid-template-columns: repeat(3, 1fr);
+  -ms-grid-columns: 1fr 1fr 1fr;
+  justify-content: center;
+  -ms-grid-column-align: center;
+  margin-bottom: 40px;
+  line-height: 18px;
+  letter-spacing: 0;
+  gap: 30px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+}
+
+.footer-title {
+  font-size: 12px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #000;
+  line-height: 100%;
+}
+
+.footer-column {
+  width: 100%;
+}
+
+.footer-column:nth-child(2) {
+  margin-left: 0;
+}
+
+.footer-column:nth-child(3) {
+  margin-left: 0;
+}
+
+.footer-links {
+  margin-bottom: 20px;
+  list-style: none;
+}
+
+.footer-link {
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 300;
+  color: #000;
+  line-height: 18px;
+  transition: color 0.3s ease;
+  -webkit-transition: color 0.3s ease;
+  -moz-transition: color 0.3s ease;
+  -ms-transition: color 0.3s ease;
+  display: inline-block;
+  padding: 5px 0;
+}
+
+.footer-link:hover {
+  color: #333;
+}
+
+.footer-text {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.footer-bottom {
+  padding: 30px 0;
+}
+
+.footer-bottom-content {
+  display: flex;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  justify-content: space-between;
+  -webkit-justify-content: space-between;
+  -ms-flex-pack: justify;
+  align-items: end;
+  -webkit-align-items: flex-end;
+  -ms-flex-align: end;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-logo {
+  align-items: center;
+  -webkit-align-items: center;
+  -ms-flex-align: center;
+  margin-left: 0;
+}
+
+.region-text {
+  margin-top: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.social-icons {
+  display: flex;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  gap: 25px;
+  margin-right: 0;
+}
+
+.social-link {
+  display: block;
+  min-height: 44px;
+  min-width: 44px;
+  display: flex;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  align-items: center;
+  -webkit-align-items: center;
+  -ms-flex-align: center;
+  justify-content: center;
+  -webkit-justify-content: center;
+  -ms-flex-pack: center;
+}
+
+.social-link img {
+  width: 25px;
+  height: 25px;
+  max-width: 100%;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  transition: opacity 0.3s ease;
+  -webkit-transition: opacity 0.3s ease;
+  -moz-transition: opacity 0.3s ease;
+  -ms-transition: opacity 0.3s ease;
+  max-width: 100%;
+}
+
+.social-icon:hover {
+  opacity: 0.7;
+}
+
+/* 大屏幕优化 */
+@media (min-width: 1400px) {
+  #mainArea {
+    max-width: 1400px;
+  }
+
+  .product-detail {
+    grid-template-columns: 1fr 450px;
+    -ms-grid-columns: 1fr 40px 450px;
+    gap: 60px;
+  }
+
+  .product-images {
+    max-width: 700px;
+  }
+
+  .product-info {
+    max-width: 450px;
+  }
+
+  .product-title {
+    font-size: 32px;
+  }
+
+  .product-price {
+    font-size: 20px;
+  }
+}
+
+/* 中等屏幕适配 */
+@media (max-width: 1024px) {
+  .leftThis {
+    margin-left: 30px;
+  }
+
+  #mainArea {
+    padding: 15px;
+  }
+
+  .product-detail {
+    gap: 30px;
+    margin-bottom: 50px;
+  }
+
+  .product-images {
+    max-width: 500px;
+  }
+
+  .product-info {
+    max-width: 350px;
+  }
+
+  .product-title {
+    font-size: 26px;
+  }
+
+  .product-price {
+    font-size: 17px;
+  }
+
+  .image-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+  .gallery-image {
+    height: 350px;
+  }
+}
+
+/* 平板设备适配 */
+@media (max-width: 768px) {
+  .leftThis {
+    margin-left: 15px;
+  }
+
+  #mainArea {
+    padding: 10px;
+  }
+
+  .product-detail {
+    display: block;
+    grid-template-columns: 1fr;
+    -ms-grid-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+
+  .product-images {
+    max-width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .thumbnail-grid {
+    grid-template-columns: repeat(4, 1fr);
+    -ms-grid-columns: 1fr 1fr 1fr 1fr;
+    gap: 8px;
+  }
+
+  .thumbnail {
+    height: 120px;
+  }
+
+  .main-image {
+    height: 500px;
+  }
+
+  .product-info {
+    max-width: 100%;
+    padding: 15px 0;
+  }
+
+  .product-title {
+    font-size: 24px;
+  }
+
+  .product-price {
+    font-size: 16px;
+    margin-bottom: 25px;
+  }
+
+  .size-selector {
+    margin-bottom: 20px;
+  }
+
+  .add-button {
+    padding: 18px;
+    font-size: 15px;
+  }
+
+  .additional-images {
+    margin-top: 40px;
+  }
+
+  .section-title {
+    font-size: 22px;
+    margin-bottom: 25px;
+  }
+
+  .image-gallery {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .gallery-image {
+    height: 300px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    -ms-grid-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .footer-bottom-content {
+    flex-direction: column;
+    -webkit-flex-direction: column;
+    -ms-flex-direction: column;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .social-icons {
+    justify-content: center;
+    -webkit-justify-content: center;
+    -ms-flex-pack: center;
+  }
+}
+
+/* 手机设备适配 */
+@media (max-width: 480px) {
+  .leftThis {
+    margin-left: 10px;
+  }
+
+  #mainArea {
+    padding: 5px;
+  }
+
+  .product-detail {
+    margin-bottom: 30px;
+  }
+
+  .thumbnail-grid {
+    grid-template-columns: repeat(3, 1fr);
+    -ms-grid-columns: 1fr 1fr 1fr;
+  }
+
+  .thumbnail {
+    height: 100px;
+  }
+
+  .main-image {
+    height: 400px;
+  }
+
+  .product-title {
+    font-size: 22px;
+    margin-bottom: 8px;
+  }
+
+  .product-price {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .size-dropdown {
+    padding: 12px 0;
+    font-size: 13px;
+  }
+
+  .size-label {
+    font-size: 13px;
+  }
+
+  .size-guide {
+    font-size: 11px;
+  }
+
+  .add-button {
+    padding: 16px;
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+
+  .detail-header {
+    font-size: 13px;
+    padding: 8px 0;
+  }
+
+  .plus-icon {
+    font-size: 16px;
+  }
+
+  .additional-images {
+    margin-top: 30px;
+  }
+
+  .section-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .gallery-image {
+    height: 250px;
+    border-radius: 6px;
+  }
+
+  .footer {
+    padding: 40px 0 0;
+  }
+
+  .footer-content {
+    gap: 30px;
+  }
+
+  .footer-title {
+    font-size: 11px;
+  }
+
+  .footer-link {
+    font-size: 11px;
+  }
+
+  .footer-text {
+    font-size: 13px;
+  }
+
+  .social-icons {
+    gap: 20px;
+  }
+
+  .social-link img {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* 超小屏幕适配 */
+@media (max-width: 360px) {
+  .leftThis {
+    margin-left: 5px;
+  }
+
+  .thumbnail-grid {
+    grid-template-columns: repeat(2, 1fr);
+    -ms-grid-columns: 1fr 1fr;
+  }
+
+  .thumbnail {
+    height: 80px;
+  }
+
+  .main-image {
+    height: 350px;
+  }
+
+  .product-title {
+    font-size: 20px;
+  }
+
+  .product-price {
+    font-size: 14px;
+  }
+
+  .add-button {
+    padding: 14px;
+    font-size: 13px;
+  }
+
+  .section-title {
+    font-size: 18px;
+  }
+
+  .gallery-image {
+    height: 200px;
+  }
+}
+
+/* 浏览器兼容性修复 */
+
+/* Safari */
+@supports (-webkit-appearance: none) {
+  .size-dropdown,
+  .add-button {
+    -webkit-appearance: none;
+  }
+
+  .main-image,
+  .thumbnail,
+  .gallery-image {
+    -webkit-backface-visibility: hidden;
+  }
+}
+
+/* Firefox */
+@-moz-document url-prefix() {
+  .size-dropdown {
+    -moz-appearance: none;
+  }
+
+  .product-detail {
+    display: -moz-grid;
+  }
+}
+
+/* IE11 兼容 */
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+  .product-detail {
+    display: -ms-grid;
+    -ms-grid-columns: 1fr 40px 400px;
+  }
+
+  .product-detail > *:nth-child(1) {
+    -ms-grid-column: 1;
+  }
+
+  .product-detail > *:nth-child(2) {
+    -ms-grid-column: 3;
+  }
+
+  .thumbnail-grid {
+    display: -ms-grid;
+    -ms-grid-columns: 1fr 1fr;
+  }
+
+  .thumbnail-grid > *:nth-child(1) {
+    -ms-grid-column: 1;
+  }
+
+  .thumbnail-grid > *:nth-child(2) {
+    -ms-grid-column: 2;
+  }
+
+  .footer-content {
+    display: -ms-grid;
+    -ms-grid-columns: 1fr 1fr 1fr;
+  }
+
+  @media (max-width: 768px) {
+    .product-detail {
+      display: block;
+    }
+
+    .thumbnail-grid {
+      -ms-grid-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    .footer-content {
+      display: block;
+    }
+  }
+}
+
+/* 高分辨率屏幕优化 */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .main-image,
+  .thumbnail,
+  .gallery-image,
+  .social-link img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* 触摸设备优化 */
+@media (pointer: coarse) {
+  .thumbnail,
+  .size-guide,
+  .detail-header,
+  .add-button,
+  .footer-link,
+  .social-link {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .size-dropdown {
+    min-height: 48px;
+    padding: 15px 10px;
+  }
+}
+
+/* 横屏模式优化 */
+@media (orientation: landscape) and (max-height: 500px) {
+  .main-image {
+    height: 300px;
+  }
+
+  .thumbnail {
+    height: 60px;
+  }
+
+  .product-title {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .product-price {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  .add-button {
+    padding: 12px;
+  }
+
+  .additional-images {
+    margin-top: 20px;
+  }
+
+  .gallery-image {
+    height: 200px;
+  }
+}
+
+/* 打印样式 */
+@media print {
+  .add-button,
+  .size-dropdown,
+  .social-icons {
+    display: none;
+  }
+
+  .product-detail {
+    display: block;
+  }
+
+  .main-image,
+  .gallery-image {
+    max-height: 300px;
+  }
+
+  .footer {
+    background: transparent;
+  }
+}
+
+/* 减少动画偏好 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
