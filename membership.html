@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>membership</title>
+    <link rel="stylesheet" href="css/current.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/membership.css">
+  </head>
+  <body>
+    <!-- Header -->
+  <header class="header">
+      <div class="header-container" id="font_nav">
+        <div class="logo">
+          <img src="images/logo.png" alt="H&M" class="logo-img" />
+        </div>
+        <div class="search-icon leftThis">
+          <a href="index.html">
+            <img src="images/Expand_left_light.png" />
+          </a>
+        </div>
+        <nav class="main-nav" style="margin-left: 6%">
+          <ul class="nav-list">
+            <li><a href="#" class="nav-link article">WOMEN</a></li>
+            <li><a href="#" class="nav-link">MEN</a></li>
+            <li><a href="#" class="nav-link">KIDS</a></li>
+          </ul>
+        </nav>
+        <div class="header-icons">
+          <button class="icon-btn">
+            <img src="images/Search_light.svg" alt="描述文本" />
+          </button>
+          <button class="icon-btn">
+            <img src="images/User_alt_light.svg" alt="描述文本" />
+          </button>
+          <button class="icon-btn">
+            <img src="images/Bag_alt_light.svg" alt="描述文本" />
+          </button>
+        </div>
+      </div>
+    </header>
+<!-- main -->
+      <main>
+        <section class="hero-section">
+            <div class="content-left">
+                <h1 class="hero-title">H&M Members experience more</h1>
+                <p class="hero-description">
+                    As an H&M Member, experience exclusive benefits, discounts and more. Our complimentary loyalty programme offers you the ability to seamlessly earn Points while enjoying unparalleled perks and promotions.
+                </p>
+                <div class="button-group">
+                    <!-- <CHANGE> Added id and onclick for modal functionality -->
+                    <a href="#" class="btn btn-primary" id="signInBtn">Sign In</a>
+                    <a href="#" class="btn btn-secondary">Register</a>
+                </div>
+            </div>
+            <div class="hero-image">
+              <img src="images/membership1.png" alt="">
+            </div>
+        </section>
+
+        <section class="how-it-works">
+            <h2 class="section-title">How it works</h2>
+            
+            <div class="earn-points">
+                <span class="earn-points-text">Earn points, receive rewards</span>
+                <span class="arrow">→</span>
+            </div>
+            
+            <p class="points-description">
+                For every 400 Points earned, H&M Members receive a RM10 Bonus Reward. Explore all the ways it pays to be an H&M Member below.
+            </p>
+            
+            <div class="rewarding-ways">
+                <span class="rewarding-ways-text">Rewarding ways to earn</span>
+                <span class="arrow">→</span>
+            </div>
+            
+            <ul class="points-list">
+                <li>1 Point for every RM1 spent</li>
+                <li>100 Points for completing your profile</li>
+                <li>100 Points for recycling garments in store</li>
+                <li>25 Points for bringing your own bag</li>
+                <li>5 Points for per review for Rate and Review</li>
+                <li>200 Points for every friend invited and completed their first purchase</li>
+            </ul>
+        </section>
+    </main>
+
+
+    <!-- <CHANGE> Added sign-in modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <button class="modal-close" id="modalClose">×</button>
+            <h2 class="modal-title">Sign In</h2>
+            <p class="modal-description">
+                Sign in with your email or sign up to become an H&M member.
+            </p>
+            <form class="modal-form">
+                <input type="email" class="form-input" placeholder="Email" required>
+                <button type="submit" class="modal-btn">Continue</button>
+                <p class="security-text">All data is kept secure</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3 class="footer-title">Corporate info</h3>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">Career at H&M</a></li>
+              <li>
+                <a href="about.html" class="footer-link">About H&M Group</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Sustainability H&M Group</a>
+              </li>
+              <li><a href="#" class="footer-link">Press</a></li>
+              <li><a href="#" class="footer-link">Investor relations</a></li>
+              <li><a href="#" class="footer-link">Corporate governance</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3 class="footer-title">Help</h3>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">Customer Service</a></li>
+              <li><a href="#" class="footer-link">My Account</a></li>
+              <li>
+                <a href="contactUs.html" class="footer-link">Find a store</a>
+              </li>
+              <li><a href="#" class="footer-link">Legal & Privacy</a></li>
+              <li><a href="#" class="footer-link">Contact</a></li>
+              <li><a href="#" class="footer-link">Report a scam</a></li>
+              <li><a href="#" class="footer-link">Secure shopping</a></li>
+              <li><a href="#" class="footer-link">Cookie Notice</a></li>
+              <li><a href="#" class="footer-link">Cookie Settings</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3 class="footer-title">Not a member yet?</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="membership.html" class="footer-link"
+                  >Get 10% off — become a member today</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="footer-bottom-content">
+            <div class="footer-logo">
+              <img src="images/logo2.png" alt="H&M" class="logo-img" />
+              <p class="region-text">Change Region: RM</p>
+            </div>
+            <div class="social-icons">
+              <a href="#" class="social-link">
+                <img src="images/Group.png" alt="" />
+              </a>
+              <a href="#" class="social-link">
+                <img src="images/Group (1).png" alt="" />
+              </a>
+              <a href="#" class="social-link">
+                <img src="images/Group (2).png" alt="" />
+              </a>
+              <a href="#" class="social-link">
+                <img src="images/Group (3).png" alt="" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/membership.js"></script>
+  </body>
+</html>
